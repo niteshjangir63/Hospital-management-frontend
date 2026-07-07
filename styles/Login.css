@@ -1,0 +1,281 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+    width: 100%;
+    min-height: 100vh;
+    background: url("/background.jpg") center/cover no-repeat;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    padding: 30px;
+}
+
+.input-container {
+    width: 380px;
+    min-height: 90vh;
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .15);
+}
+
+
+
+.input-container {
+    width: 380px;
+    min-height: 90vh;
+    background: #fff;
+    border-radius: 18px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, .15);
+
+    animation: bounceIn .8s ease;
+}
+
+@keyframes bounceIn {
+    0% {
+        opacity: 0;
+        transform: scale(0.7) translateY(80px);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.05) translateY(-10px);
+    }
+
+    80% {
+        transform: scale(0.98) translateY(5px);
+    }
+
+    100% {
+        transform: scale(1) translateY(0);
+    }
+}
+
+.input {
+    width: 100%;
+}
+
+.input input {
+    width: 100%;
+    height: 45px;
+    padding: 0 15px;
+    border: 2px solid #DCE6F2;
+    border-radius: 8px;
+    font-size: 15px;
+    transition: .25s ease;
+}
+
+.input input:focus {
+    outline: none;
+    border-color: #0D5FD3;
+    box-shadow: 0 0 0 3px rgba(13, 95, 211, .15);
+}
+
+.login-button {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.login-button button {
+    width: 100%;
+    height: 45px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #0D5FD3;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.login-button button:disabled {
+
+    opacity: .50;
+    cursor: not-allowed;
+}
+
+.login-button button:hover {
+    background: #0A4DBA;
+}
+
+.LinkBtn button {
+    margin-top: 0;
+    background: white;
+    color: #0D5FD3;
+    border: 2px solid #0D5FD3;
+}
+
+
+
+.LinkBtn button:hover {
+    background: #0D5FD3;
+    color: white;
+}
+
+.login-links {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+
+.forgot-btn {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.forgotLink {
+    text-decoration: none;
+    color: #0D5FD3;
+    font-weight: 500;
+}
+
+.forgotLink:hover {
+    text-decoration: underline;
+}
+
+.hrLine {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 10px 0;
+}
+
+.hrLine span {
+    flex: 1;
+    height: 1px;
+    background: #DCE6F2;
+}
+
+.hrLine p {
+    color: #6B7280;
+    font-size: 14px;
+    white-space: nowrap;
+}
+
+/* Role Cards */
+
+.loginAsContanainer {
+    width: 100%;
+    display: flex;
+    gap: 12px;
+}
+
+.login-card {
+    flex: 1;
+    padding: 15px 10px;
+    border: 2px solid #DCE6F2;
+    border-radius: 12px;
+    background: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: .25s ease;
+}
+
+.login-card input {
+    display: none;
+}
+
+.login-card i {
+    font-size: 28px;
+    color: #0D5FD3;
+}
+
+.login-card h4 {
+    color: #1F2A44;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.login-card:hover {
+    border-color: #0D5FD3;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(13, 95, 211, .15);
+}
+
+.login-card.active {
+    background: #EAF4FF;
+    border-color: #0D5FD3;
+    box-shadow: 0 0 0 3px rgba(13, 95, 211, .12);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+
+    .container {
+        justify-content: center;
+        align-items: flex-start;
+        padding: 20px 15px;
+        min-height: 100vh;
+    }
+
+    .input-container {
+        width: 100%;
+        max-width: 420px;
+        min-height: auto;
+        padding: 20px;
+        gap: 10px;
+        margin: 20px 0;
+    }
+
+    .loginAsContanainer {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .login-card {
+        width: 100%;
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 12px 15px;
+        gap: 15px;
+    }
+
+    .login-card i {
+        font-size: 22px;
+    }
+
+    .login-card h4 {
+        font-size: 14px;
+    }
+
+    .login-links {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+    }
+
+    .hrLine {
+        margin: 5px 0;
+    }
+
+    .input input,
+    .login-button button {
+        height: 42px;
+    }
+}
